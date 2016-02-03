@@ -1,2 +1,0 @@
-yolo
-[etusivulle](Home)

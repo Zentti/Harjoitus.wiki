@@ -59,7 +59,6 @@ PetCapsule on edistynyt järjestelmä johon keskeisenä osana kuuluu lemmikin ko
 
 ### Sidosryhmät 
 
-
 ![](https://www.lucidchart.com/publicSegments/view/192a7fc3-2506-4113-92be-6163339237d6/image.jpeg)
 Sidosryhmät 
 
@@ -69,9 +68,8 @@ Sidosryhmät
 * Tyäukot, firman työntekijät
 * 420BlAzEiT, häirintää harrastava kiusantekoyhdistys. 
 
-Tunnistetut asiakasprofiilit 
 
-## Asiakasprofiilit (Customer Profiles)
+## Asiakasprofiilit 
 
 
   * [Asiakasprofiili 1](https://github.com/Zentti/Harjoitus/wiki/Asiakasprofiili-1)

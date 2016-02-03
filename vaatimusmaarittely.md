@@ -30,12 +30,14 @@ Sisällysluettelo ?
   * Mihin se liittyy ? 
   * Tärkeätä tietää
   * Oleellista lukijalle ?
+
 Esittelemme PetCapsule järjestelmän ja siihen liittyvät järjestelmät. PetCapsule on edistynyt järjestelmä jossa on internetin välityksellä yhdistetty koppi ja kopin omistaja. 
 
 ### Lyhyt tuote/palvelukuvaus/asiakastarina
 
   * Mitä määritetyltä palvelulta odotetaan? lyhyesti
   * Asiakastarina
+
 PetCapsule on edistynyt järjestelmä johon keskeisenä osana kuuluu lemmikin koppi, jossa on kamera ja joka on internetiin yhteydessä. Järjestelmään sisältyy PC/mobiili sovellus, jonka avulla koppia voidaan hallita. Sovellukseen rekisteröidään kopissa asuvan eläimen tiedot ja sovelluksen avulla voidaan seurata videoyhteydellä mitä kopissa tapahtuu. Sovellukseen 
 
 ### Tilaaja

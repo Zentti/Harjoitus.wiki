@@ -54,10 +54,10 @@ PetCapsule on edistynyt järjestelmä johon keskeisenä osana kuuluu lemmikin ko
 | Esi-katselmointi | 25.2.2017 | |  | P1 |
 | Vaatimusmäärittely luovutetaan | 28.2.2017 | 12.2.2017 |  | P1 |
 
-## Palvelun/ohjelmiston tunnistetut sidosryhmät ja asiakkaat (Stakeholders and customers) 
+## PetCapsulen tunnistetut sidosryhmät ja asiakkaat 
 
 
-### Sidosryhmät (Stakeholders)
+### Sidosryhmät 
 
 
 ![](https://www.lucidchart.com/publicSegments/view/192a7fc3-2506-4113-92be-6163339237d6/image.jpeg)

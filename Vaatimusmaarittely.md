@@ -71,14 +71,11 @@ PetCapsule on edistynyt järjestelmä johon keskeisenä osana kuuluu lemmikin ko
 ![](https://www.lucidchart.com/publicSegments/view/192a7fc3-2506-4113-92be-6163339237d6/image.jpeg)
 Sidosryhmät 
 
-* Mungo consulting Oy, Palvelun tarjoaja
-* RahoittajaA, yrityksen osakas, Bankoman Oy, osakkeen omistaja 55 %
-* RahoittajaB, Yrityksen osakas, Mauri Bosse, omistaa 5 %
-* TuotantotiimiA, em. yrityksen työntekijät, Kalle, Kille, Pelle ja Pöppö
-* SuurAsiakasA, NordMan Oy, yritysasiakas
-* SuurAsiakasB, Bill Cates Ikkunatehdas, yritysasiakas
-* Bad Man, kiusantekijä
-* Snake Consulting Oy, kilpailija
+* CatPepsule, kissoille suunnattu pepsuulipalvelu, suurin kilpailija.
+* Mersuklubi Oy, yrityksen päärahoittaja.
+* Rahafirma Oy, yrityksen toinen rahoittaja.
+* Tyäukot, firman työntekijät
+* 420BlAzEiT, häirintää harrastava kiusantekoyhdistys. 
 
 Tunnistetut asiakasprofiilit 
 

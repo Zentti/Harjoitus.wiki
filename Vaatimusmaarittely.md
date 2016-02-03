@@ -67,6 +67,7 @@ Sidosryhmät
 * Rahafirma Oy, yrityksen toinen rahoittaja.
 * Tyäukot, firman työntekijät
 * 420BlAzEiT, häirintää harrastava kiusantekoyhdistys. 
+* Mahtimeisseli34, PetCapsulen kanta-asiakas sekä maalausfirman omistaja.
 
 
 ## Asiakasprofiilit 

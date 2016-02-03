@@ -74,15 +74,15 @@ Tunnistetut asiakasprofiilit
 ## Asiakasprofiilit (Customer Profiles)
 
 
-  * [Linkki asiakasprofiiliin 1](https://github.com/Zentti/Harjoitus/wiki/Asiakasprofiili-1)
-  * [Linkki asiakasprofiiliin 2](https://github.com/Zentti/Harjoitus/wiki/Asiakasprofiili-2)
-  * [Linkki asiakasprofiiliin 3](https://github.com/Zentti/Harjoitus/wiki/Asiakasprofiili-3)
-  * [Linkki asiakasprofiiliin 4](https://github.com/Zentti/Harjoitus/wiki/Asiakasprofiili-4)
-  * [Linkki asiakasprofiiliin 5](https://github.com/Zentti/Harjoitus/wiki/Asiakasprofiili-5)
-  * [Linkki asiakasprofiiliin 6](https://github.com/Zentti/Harjoitus/wiki/Asiakasprofiili-6)
-  * [Linkki asiakasprofiiliin 7](https://github.com/Zentti/Harjoitus/wiki/Asiakasprofiili-7)
-  * [Linkki asiakasprofiiliin 8](https://github.com/Zentti/Harjoitus/wiki/Asiakasprofiili-8)
-  * [Linkki asiakasprofiiliin 9](https://github.com/Zentti/Harjoitus/wiki/Asiakasprofiili-9)
+  * [Asiakasprofiili 1](https://github.com/Zentti/Harjoitus/wiki/Asiakasprofiili-1)
+  * [Asiakasprofiili 2](https://github.com/Zentti/Harjoitus/wiki/Asiakasprofiili-2)
+  * [Asiakasprofiili 3](https://github.com/Zentti/Harjoitus/wiki/Asiakasprofiili-3)
+  * [Asiakasprofiili 4](https://github.com/Zentti/Harjoitus/wiki/Asiakasprofiili-4)
+  * [Asiakasprofiili 5](https://github.com/Zentti/Harjoitus/wiki/Asiakasprofiili-5)
+  * [Asiakasprofiili 6](https://github.com/Zentti/Harjoitus/wiki/Asiakasprofiili-6)
+  * [Asiakasprofiili 7](https://github.com/Zentti/Harjoitus/wiki/Asiakasprofiili-7)
+  * [Asiakasprofiili 8](https://github.com/Zentti/Harjoitus/wiki/Asiakasprofiili-8)
+  * [Asiakasprofiili 9](https://github.com/Zentti/Harjoitus/wiki/Asiakasprofiili-9)
 
 
 ## Sidosryhmäkartta (Stakeholder map)

@@ -140,6 +140,14 @@ ohjelmiston osa-alueita/lohkoja?
   * Ominaisuuteen liittyvät vaatimukset ?
   * UI-Näkymä ?
   * Testauksessa huomioitavaa
+Videopuhelu
+
+Vaatimukset:
+Internetyhteys, kamera, laite jolla videota katsoo. 
+
+Testauksessa huomioitavaa:
+
+
 
 ### Ominaisuus 2
 

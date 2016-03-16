@@ -144,45 +144,65 @@ ohjelmiston osa-alueita/lohkoja?
   * [Tsekkaa MVP - Minimum Viable Product Features](https://en.wikipedia.org/wiki/Minimum_viable_product)
 
 
+
 ### Ominaisuus 1: Videopuhelu
 
 * Kuvaus:
+
 Käyttäjä pystyy ottamaan videoyhteyden omaan Pet Capsule koppaansa ja katselemaan lemmikkiään. 
 
 * Vaatimukset:
+
 Internetyhteys, kamera, laite jolla videota katsoo, sovellukseen kohta josta videota voi katsoa. 
 
 * Testauksessa huomioitavaa:
+
 Tietoturva, kirjautuminen toimii, video näkyy päätelaitteella. 
 
 
 ### Ominaisuus 2: GPS panta
 
 * Kuvaus: 
+
 Eläimen kaulaan asennetaan Pet Capsule GPS panta, sekä koppaan asennetaan sensori ja sen jälkeen koppa ja eläimen panta rekisteröidään pariksi jonka avulla voidaan todeta että omassa kopassa on varmasti oma eläin. Pannan avulla voi myös seurata eläimen liikkeita GPS:n avulla sekä katsoa eläimen ruumiin lämpötilan ja sydämen sykkeen.  
 
 * Vaatimukset:
+
 Pet Capsule koppaan lisättävät sensorit ja eläimen kaulaan laitettava Pet Capsule panta. Sovellukseen kohta josta tietoja voi katsella. 
 
 * Testauksessa huomioitava:
+
 Tietoturva, sensoreiden toiminta ja oikeanlainen herkkyys, sovelluksen toiminta. 
 
 
 ### Ominaisuus 3: Palveluiden tilaaminen
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Prototyyppi näkymä?
-  * Testauksessa huomioitavaa
+* Kuvaus
 
-### Ominaisuus 4: 
+Pet Capsule kopan voi toimittaa Pet Capsule hotelliin jossa on mahdollista tilata erilaisia palveluita, kuten eläimen peseminen, trimmaus, hieronta, leikkiminen ja ruokkiminen. Palvelut on myös mahdollista ajastaa, esim ruoka klo 07:00 ja 18:00. Pet Capsule hotellin työntekijät suorittavat sitten tilatut ja ajastetut palvelut.
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Prototyyppi näkymä?
-  * Testauksessa huomioitavaa
+* Vaatimukset ?
+
+Pet Capsule hotelli. Tietojärjestelmä johon Pet Capsule sovelluksen avulla voidaan tehdä varauksia, varaukset mahdollisia myös suoraan hotellin työntekijöille. Sovellukseen kohta josta hallinnoidaan hotellissa olevaa koppaa.
+
+* Testauksessa huomioitavaa:
+
+Varausjärjestelmän toimivuus, työntekijöiden ammattitaito, sovelluksen toimivuus. 
+
+### Ominaisuus 4: Videoleikkeet ja kuvat
+
+* Kuvaus:
+
+Koppaan asennetun kameran avulla asiakas voi ottaa lyhyitä (max 60s) videoleikkeitä, tai kuvia jotka tallentuvat arkistoon. Videoleikkeitä ja kuvia voi ottaa myös kesken videopuhelun. 
+
+* Ominaisuuteen liittyvät vaatimukset:
+
+Joku palvelin tai muu paikka jonne kuvat ja videoleikkeet voi tallentaa. Sovellukseen kohta jossa voi ottaa videoleikkeitä ja kuvia, sekä videopuhelun aikana valinnat joista voi ottaa videoleikkeitä tai kuvia.
+
+* Testauksessa huomioitavaa:
+
+Videoleikkeiden ja kuvien tallentuminen oikeaan paikkaan, tallennuspaikan toiminta. Videopuheluun yhdistetyn kuvaamisen toimivuus.
+
 
 ## Käyttötapaukset
 

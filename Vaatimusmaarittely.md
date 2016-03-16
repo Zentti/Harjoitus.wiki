@@ -134,12 +134,6 @@ ohjelmiston osa-alueita/lohkoja?
   * Mitä ovat oleelliset ominaiduudet ?
   * [Tsekkaa MVP - Minimum Viable Product Features](https://en.wikipedia.org/wiki/Minimum_viable_product)
 
-### Ominaisuus 1
-
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Testauksessa huomioitavaa
 
 ### Ominaisuus 1: Videopuhelu
 
@@ -147,20 +141,25 @@ Kuvaus:
 Käyttäjä pystyy ottamaan videoyhteyden omaan Pet Capsule koppaansa ja katselemaan lemmikkiään. 
 
 Vaatimukset:
-Internetyhteys, kamera, laite jolla videota katsoo. 
+Internetyhteys, kamera, laite jolla videota katsoo, sovellukseen kohta josta videota voi katsoa. 
 
 Testauksessa huomioitavaa:
-Tietoturva, kirjautumiskäytäntö?
+Tietoturva, kirjautuminen toimii, video näkyy päätelaitteella. 
 
 
-### Ominaisuus 2
+### Ominaisuus 2: Eläimen lämpötilojen ja sykkeen tarkastelu
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Testauksessa huomioitavaa
+Kuvaus: 
+Pet Capsule koppaan asennettujen sensoreiden avulla eläimen ruumiin lämpötilaa sekä sydämen sykettä voidaan seurata ja näitä tietoja voi katsoa Pet Capsule sovelluksen avulla. 
 
-### Ominaisuus 3
+Vaatimukset:
+Pet Capsule koppaan lisättävät lämpötila ja syke sensorit. Sovellukseen kohta josta tietoja voi katsella. 
+
+Testauksessa huomioitava:
+Tietoturva, sensoreiden toiminta ja oikeanlainen herkkyys, sovelluksen toiminta. 
+
+
+### Ominaisuus 3: 
 
   * Kuvaus
   * Ominaisuuteen liittyvät vaatimukset ?

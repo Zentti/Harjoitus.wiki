@@ -140,13 +140,17 @@ ohjelmiston osa-alueita/lohkoja?
   * Ominaisuuteen liittyvät vaatimukset ?
   * UI-Näkymä ?
   * Testauksessa huomioitavaa
-Videopuhelu
+
+### Ominaisuus 1: Videopuhelu
+
+Kuvaus:
+Käyttäjä pystyy ottamaan videoyhteyden omaan Pet Capsule koppaansa ja katselemaan lemmikkiään. 
 
 Vaatimukset:
 Internetyhteys, kamera, laite jolla videota katsoo. 
 
 Testauksessa huomioitavaa:
-
+Tietoturva, kirjautumiskäytäntö?
 
 
 ### Ominaisuus 2

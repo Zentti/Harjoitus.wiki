@@ -137,29 +137,29 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Ominaisuus 1: Videopuhelu
 
-Kuvaus:
+* Kuvaus:
 Käyttäjä pystyy ottamaan videoyhteyden omaan Pet Capsule koppaansa ja katselemaan lemmikkiään. 
 
-Vaatimukset:
+* Vaatimukset:
 Internetyhteys, kamera, laite jolla videota katsoo, sovellukseen kohta josta videota voi katsoa. 
 
-Testauksessa huomioitavaa:
+* Testauksessa huomioitavaa:
 Tietoturva, kirjautuminen toimii, video näkyy päätelaitteella. 
 
 
-### Ominaisuus 2: Eläimen lämpötilojen ja sykkeen tarkastelu
+### Ominaisuus 2: GPS panta
 
-Kuvaus: 
-Pet Capsule koppaan asennettujen sensoreiden avulla eläimen ruumiin lämpötilaa sekä sydämen sykettä voidaan seurata ja näitä tietoja voi katsoa Pet Capsule sovelluksen avulla. 
+* Kuvaus: 
+Eläimen kaulaan asennetaan Pet Capsule GPS panta, sekä koppaan asennetaan sensori ja sen jälkeen koppa ja eläimen panta rekisteröidään pariksi jonka avulla voidaan todeta että omassa kopassa on varmasti oma eläin. Pannan avulla voi myös seurata eläimen liikkeita GPS:n avulla sekä katsoa eläimen ruumiin lämpötilan ja sydämen sykkeen.  
 
-Vaatimukset:
-Pet Capsule koppaan lisättävät lämpötila ja syke sensorit. Sovellukseen kohta josta tietoja voi katsella. 
+* Vaatimukset:
+Pet Capsule koppaan lisättävät sensorit ja eläimen kaulaan laitettava Pet Capsule panta. Sovellukseen kohta josta tietoja voi katsella. 
 
-Testauksessa huomioitava:
+* Testauksessa huomioitava:
 Tietoturva, sensoreiden toiminta ja oikeanlainen herkkyys, sovelluksen toiminta. 
 
 
-### Ominaisuus 3: 
+### Ominaisuus 3: Palveluiden tilaaminen
 
   * Kuvaus
   * Ominaisuuteen liittyvät vaatimukset ?
@@ -167,7 +167,7 @@ Tietoturva, sensoreiden toiminta ja oikeanlainen herkkyys, sovelluksen toiminta.
   * Prototyyppi näkymä?
   * Testauksessa huomioitavaa
 
-### Ominaisuus 4
+### Ominaisuus 4: 
 
   * Kuvaus
   * Ominaisuuteen liittyvät vaatimukset ?

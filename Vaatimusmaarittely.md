@@ -54,6 +54,15 @@ PetCapsule on edistynyt järjestelmä johon keskeisenä osana kuuluu lemmikin ko
 ![](https://www.lucidchart.com/publicSegments/view/192a7fc3-2506-4113-92be-6163339237d6/image.jpeg)
 Sidosryhmät 
 
+* PetCapsule-myyjät
+* PetCapsule hoitokotien yrittäjät
+* PetCapsule palveluiden ylläpitäjät
+* PetCapsule verkkokaupan ylläpitäjät
+* PetCapsule konseptin kehittäjät
+* PetCapsule Johtajat ja rahoittajat
+* PetCapsule asiakkaat
+* PetCapsule väärinkäyttäjät
+* PetCapsule kilpailijat
 * CatPepsule, kissoille suunnattu pepsuulipalvelu, suurin kilpailija.
 * Mersuklubi Oy, yrityksen päärahoittaja.
 * Rahafirma Oy, yrityksen toinen rahoittaja.

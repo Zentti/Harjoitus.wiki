@@ -91,7 +91,7 @@ Sidosryhmät
 
 ## Yleinen palvelun asiakaspolku (General Customer Journey)
 
-![]https://www.lucidchart.com/publicSegments/view/8df5b207-ebcb-43eb-938a-bf82729794f4/image.png
+![](https://www.lucidchart.com/publicSegments/view/8df5b207-ebcb-43eb-938a-bf82729794f4/image.png)
 
 Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edustajia
 

@@ -110,11 +110,21 @@ Onko olemassa erilaisia tuoteversioita eri ympäristöihin, mitä?
 
 ohjelmiston osa-alueita/lohkoja?
 
-  * Hallintapaneeli ?
-  * Tietokanta-palvelut ?
-  * Käyttöliittymät ?
-  * Autentikointi ?
-  * Laskutus ?
+  * Hallintapaneeli:
+
+  * Tietokanta-palvelut:
+
+  * Käyttöliittymät:
+    * IOS
+    * Android
+    * PC
+  * Autentikointi:
+    * Käyttäjätili
+    * Salasana
+    * Varmistus siitä, että kyseessä on oikea ihminen
+  * Laskutus:
+    * Sähköinen (Ilmainen)
+    * Kirjallinen(2,50€)
 
 ## Tärkeimmät asiakaspolut (Customer Journey Maps) valituiden asiakasprofiilien näkökulmasta
 
@@ -122,18 +132,32 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Asiakaspolku käytöönotto [asiakasprofiili_1] näkökulmasta
 
-* lorem ipsum
+* Jarmolla on käytössä työsuhde tietokone ja älypuhelin
+* Jarmo löytää internetistä tietoa palvelusta
+* Palvelu herättää mielenkiintoa
+* Jarmo tilaa yhden tuotteen testiin
+* Jarmo luo käyttäjätilin tietokoneella ja lataa sovelluksen älypuhelimeensa
+* Jarmo kirjautuu sovellukseen, yhdistää käyttäjätilin ja tuotteen
 * Blue Print-kuva ?
 
 
 ### Asiakaspolku tuotteen takuukorjaus [asiakasprofiili_2] näkökulmasta
 
-* lorem ipsum
+* Olgalla on vinopino Pet Capsule tuotteita varastossa
+* Olga tarkistaa laatikoiden sisällön ja huomaa että muutama tuotteista on viallisia
+* Olga soittaa asiakaspalveluun, jossa Olgalle neuvotaan mihin osoitteeseen vialliset tuotteet lähetetään
+* Olga pakkaa tuotteet ja lähettää
+* Olgaan otetaan yhteyttä, kun tuotteet on tarkistettu
+* Olgalle lähetetään uudet korvaavat tuotteet
 * Blue Print-kuva ?
 
 ### Asiakaspolku tuotten uudelleenasennus [asiakasprofiili_3] näkökulmasta
 
-* lorem ipsum
+* Simo ostaa Tori.fi:stä käytetyn tuotteen
+* Simo ottaa tietoa Pet Capsule sivuilta, kuinka uudelleen asennus tapahtuu.
+* Sivuilla tulee ilmi, että edellisen käyttäjän paritus tulee poistaa painamalla hard reset näppäintä laitteen pohjasta
+* Simo luo käyttäjän Pet Capsulen verkkosivuilla, lataa sovelluksen älypuhelimeen
+* Simo kirjautuu palveluun
 * Blue Print-kuva ?
 
 

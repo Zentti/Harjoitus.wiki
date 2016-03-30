@@ -1,3 +1,6 @@
+![](https://www.lucidchart.com/publicSegments/view/7fa80a9b-f5a4-42c6-b282-6d6c388929fd/image.jpeg)
+
+
 # Pet Capsule-häkin käyttöönotto kotona
 ## Pakkauksen sisältö:
 * Häkki

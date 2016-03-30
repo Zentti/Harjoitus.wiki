@@ -1,0 +1,12 @@
+
+* Kuvaus:
+
+Eläimen kaulaan asennetaan Pet Capsule GPS panta, sekä koppaan asennetaan sensori ja sen jälkeen koppa ja eläimen panta rekisteröidään pariksi jonka avulla voidaan todeta että omassa kopassa on varmasti oma eläin. Pannan avulla voi myös seurata eläimen liikkeita GPS:n avulla sekä katsoa eläimen ruumiin lämpötilan ja sydämen sykkeen.
+
+* Vaatimukset:
+
+Pet Capsule koppaan lisättävät sensorit ja eläimen kaulaan laitettava Pet Capsule panta. Sovellukseen kohta josta tietoja voi katsella.
+
+* Testauksessa huomioitava:
+
+Tietoturva, sensoreiden toiminta ja oikeanlainen herkkyys, sovelluksen toiminta. 

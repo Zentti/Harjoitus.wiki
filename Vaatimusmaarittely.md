@@ -8,8 +8,9 @@ Julkinen
 
 ### Oikeudet
 
-Myö
-
+* Joonas Mankinen
+* Niko Poutanen
+* Mikael Romanov
 
 ## Sisältö
 
@@ -307,14 +308,20 @@ Videoleikkeiden ja kuvien tallentuminen oikeaan paikkaan, tallennuspaikan toimin
 
 ### Prototyypin esittely
 
-   * Linkit prototyyppi ympäristöön
-   * Tarvittavat tiedot prototyypin tarkasteluun
+   * [Käyttäjätilin luonti](https://www.fluidui.com/editor/live/preview/p_yMuF5hUtde1NVTlwBbyrMuguc2fQMNcP.1457525999325)
+   * [Sovellus](https://www.fluidui.com/editor/live/preview/p_Td08HsTR96A577nAm5zh0uV8raLhnZUH.1459334611495)
 
 
 ## Palvelun/ohjelmiston arkkitehtuuri
 
   * Tämä osio voidaan sisällyttää osaksi teknistä suunnittelua. 
   * Vaatimusmäärittelyssä voi kuitenkin olla  hyvä tarvittaessa kuvata yleistä totetutusta ja siihen liittyviä ongelmakohtia
+    * Käyttäjäehtojen hyväksyminen
+    * Käyttäjätilin validointi sähköpostista
+    * Salasanan palauttaminen
+    * Kirjautuminen sisään ulkoisella palvelulla(Google tai Facebook)
+    * Käyttäjätilin poistaminen
+    * Laitteen Hard reset
   
 
 ![](https://camo.githubusercontent.com/5c169deb4debb278bb6219208f577843075ddab3/68747470733a2f2f7777772e64726f70626f782e636f6d2f732f6179707170797376726831316133312f636f6e747269626f6172642d6172636869746563747572652e706e673f646c3d31)

@@ -85,11 +85,6 @@ Sidosryhmät
   * [Asiakasprofiili 8](https://github.com/Zentti/Harjoitus/wiki/Asiakasprofiili-8)
   * [Asiakasprofiili 9](https://github.com/Zentti/Harjoitus/wiki/Asiakasprofiili-9)
 
-
-## Sidosryhmäkartta (Stakeholder map)
-
-![](https://www.lucidchart.com/publicSegments/view/afbaa205-0924-40f8-a0a1-96e281aafcf5/image.png)
-
 ## Yleinen palvelun asiakaspolku (General Customer Journey)
 
 ![](https://www.lucidchart.com/publicSegments/view/8df5b207-ebcb-43eb-938a-bf82729794f4/image.png)

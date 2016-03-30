@@ -98,18 +98,21 @@ Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edusta
 
 Millaisiin osa-alueiseiin voidaan ohjelmisto/palvelu voidaan jakaa.
 
-Onko olemassa erilaisia tuoteversioita eri ympäristöihin, mitä?
+  * Tietokoneelle (Sovellus)
+  * Tietokoneelle (Työpöytä versio)
+  * Puhelimelle (Sovellus)
+  * Puhelimelle (Mobiili versio)
 
-  * Työpöytäversio ?
-  * Mobiiliversio ?
-  * Kenttäversio  
-
-ohjelmiston osa-alueita/lohkoja?
+Ohjelmiston osa-alueita/lohkoja:
 
   * Hallintapaneeli:
-
+    * Käyttätilin poistaminen
+    * Salasanan vaihtaminen
+    * Sähköpostin vaihtaminen
   * Tietokanta-palvelut:
-
+    * 
+    * 
+    * 
   * Käyttöliittymät:
     * IOS
     * Android
@@ -159,8 +162,17 @@ ohjelmiston osa-alueita/lohkoja?
 
 ## Tärkeimmät piirteet/ominaisuudet (Features)
 
-  * Kirjataan tärkeimmät ominaisuudet
-  * Mitä ovat oleelliset ominaiduudet ?
+  * Kirjataan tärkeimmät ominaisuudet:
+    * Videopuhelu
+    * Äänipuhelu
+    * Videoleikkeet ja kuvat
+    * GPS panta
+    * Lisäpalvelut
+  * Mitä ovat oleelliset ominaiduudet:
+    * Toimivuus
+    * Yksinkertaisuus
+    * Nopeus
+    * Kevyt
   * [Tsekkaa MVP - Minimum Viable Product Features](https://en.wikipedia.org/wiki/Minimum_viable_product)
 
 

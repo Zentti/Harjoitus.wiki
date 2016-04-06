@@ -1,5 +1,3 @@
-[Vaatimusmäärittely](https://github.com/Zentti/Harjoitus/wiki/Vaatimusmaarittely)
-
 ## PetCapsule vaatimusmäärittely
 
 Dokumentin versionumero 1.0

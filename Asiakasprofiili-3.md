@@ -19,4 +19,4 @@ Viranomainen
 
 Käytössä yleensä kannettava tietokone (PC)
 
-[Takaisin](https://github.com/Zentti/Harjoitus/wiki/Vaatimusm%C3%A4%C3%A4rittely)
+[Takaisin vaatiumusmäärittelyyn](https://github.com/Zentti/Harjoitus/wiki/Vaatimusm%C3%A4%C3%A4rittely)

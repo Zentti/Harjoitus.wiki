@@ -1,3 +1,4 @@
+[Ominaisuus videopuhelu](https://github.com/Zentti/Harjoitus/wiki/Ominaisuus-1:-USE-CASE-%28Videopuhelu%29)
 [Tästä takaisin vaatimusmäärittelyyn](https://github.com/Zentti/Harjoitus/wiki/Vaatimusm%C3%A4%C3%A4rittely)
 
 ### Testitapaus ID : TCID1234

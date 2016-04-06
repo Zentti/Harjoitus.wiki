@@ -136,7 +136,7 @@ Joku palvelin tai muu paikka jonne kuvat ja videoleikkeet voi tallentaa. Sovellu
 
 Videoleikkeiden ja kuvien tallentuminen oikeaan paikkaan, tallennuspaikan toiminta. Videopuheluun yhdistetyn kuvaamisen toimivuus.
 
-## Pet Capsule tuotteen vaatimukset
+## [Pet Capsule tuotteen vaatimukset](https://github.com/Zentti/Harjoitus/wiki/Pet-Capsule-tuotteen-vaatimukset)
 
 
 ## Käyttötapaukset

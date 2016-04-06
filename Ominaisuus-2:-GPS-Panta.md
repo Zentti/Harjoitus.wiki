@@ -10,3 +10,7 @@ Pet Capsule koppaan lisättävät sensorit ja eläimen kaulaan laitettava Pet Ca
 * Testauksessa huomioitava:
 
 Tietoturva, sensoreiden toiminta ja oikeanlainen herkkyys, sovelluksen toiminta. 
+
+Ninjamock näkymä:
+
+![](http://student.labranet.jamk.fi/~K2438/petcapsule/Panta.PNG)

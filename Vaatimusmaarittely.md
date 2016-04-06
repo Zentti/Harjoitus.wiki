@@ -25,27 +25,6 @@ Esittelemme PetCapsule järjestelmän ja siihen liittyvät järjestelmät. PetCa
 
 PetCapsule on edistynyt järjestelmä johon keskeisenä osana kuuluu lemmikin koppi, jossa on kamera ja joka on internetiin yhteydessä. Järjestelmään sisältyy PC/mobiili sovellus, jonka avulla koppia voidaan hallita. Sovellukseen rekisteröidään kopissa asuvan eläimen tiedot ja sovelluksen avulla voidaan seurata videoyhteydellä mitä kopissa tapahtuu. Sovellukseen 
 
-### Tilaaja
-
-  * Kuka on tilaaja, yhteistiedot ?
-  * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
-
-### Toimittaja
-
-  * Kuka on toimittaja, yhteistiedot ?
-  * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
-
-### Aikataulu
-
-  * Mitä alustavasti tullaan tekemään ja milloin ?
-  * Kannattaa viedä osaksi projektisuunnitelmaa ?
-
-| Etappi | Alkaa | Loppuu | | | 
-|:-----:|:-----:|:-----:|:-----:|:-----:|
-| Profiiliasiakastapaamiset | 1.2.2017 | 12.2.2017 |  | P3 |
-| Sidosryhmä tapaaminen | 13.2.2017 | |  | P4 |
-| Esi-katselmointi | 25.2.2017 | |  | P1 |
-| Vaatimusmäärittely luovutetaan | 28.2.2017 | 12.2.2017 |  | P1 |
 
 ## PetCapsulen tunnistetut sidosryhmät ja asiakkaat 
 

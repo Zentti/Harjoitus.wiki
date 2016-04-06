@@ -33,4 +33,4 @@ Lopputuloksena asiakas saa otettua ja tallennettua kuvia ja videoita kopan kamer
 
 Käyttötiheys riippuu täysin asiakkaan tarpeista ottaa videoita tai kuvia kopasta. 
 
-[Takaisin](https://github.com/Zentti/Harjoitus/wiki/Ominaisuus-4:-Videoleikkeet-ja-kuvat)
+[Takaisin vaatiumusmäärittelyyn](https://github.com/Zentti/Harjoitus/wiki/Vaatimusm%C3%A4%C3%A4rittely)

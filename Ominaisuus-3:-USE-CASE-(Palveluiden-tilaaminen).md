@@ -7,3 +7,5 @@
     Lasku on lisätty hotellin laskuun
     Tilauksen jälkeen sovellus palaa taikaisin sovelluksen alku näkymään
 
+
+[Takaisin](https://github.com/Zentti/Harjoitus/wiki/Ominaisuus-3:-Palveluiden-tilaaminen)

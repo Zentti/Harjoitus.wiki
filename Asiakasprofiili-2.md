@@ -17,4 +17,4 @@ Mahdollinen PetCapsule-yrittäjä
 
 Googlen käyttö ja dokumenttien kirjoittelu sujuu. Puhelin aplikaatioita tarpeen mukaan. 
 
-[Takaisin](https://github.com/Zentti/Harjoitus/wiki/Vaatimusm%C3%A4%C3%A4rittely)
+[Takaisin vaatiumusmäärittelyyn](https://github.com/Zentti/Harjoitus/wiki/Vaatimusm%C3%A4%C3%A4rittely)

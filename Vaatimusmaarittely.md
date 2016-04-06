@@ -78,7 +78,7 @@ Sidosryhmät
 
 
 
-### Ominaisuus 1: Videopuhelu
+### Ominaisuus 1: [Videopuhelu](https://github.com/Zentti/Harjoitus/wiki/Ominaisuus-1:-Videopuhelu)
 
 * Kuvaus:
 

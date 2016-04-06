@@ -29,10 +29,6 @@ Ominaisuuden käyttötapaus
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
 
-Internetyhteys, joka pystyy toistamaan videota, kamera, laite jolla videota katsoo, sovellukseen kohta josta videota voi katsoa.
-
-
-
 | Vaatimus ID | Kuvaus | 
 |:-----:|:-----:|
 |VT0001| Palvelun täytyy toimia Android versiosssa 4.0 alkaen | 

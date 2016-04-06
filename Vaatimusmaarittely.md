@@ -139,12 +139,7 @@ Joku palvelin tai muu paikka jonne kuvat ja videoleikkeet voi tallentaa. Sovellu
 
 Videoleikkeiden ja kuvien tallentuminen oikeaan paikkaan, tallennuspaikan toiminta. Videopuheluun yhdistetyn kuvaamisen toimivuus.
 
-
 ## Käyttötapaukset
-
-### Tärkeimmät käyttötapaukset kuvana
-
-![](https://www.lucidchart.com/publicSegments/view/6994e113-aa9d-4eeb-ab5d-edc605b604ef/image.png)
 
 ### Käyttötapaus 1
 

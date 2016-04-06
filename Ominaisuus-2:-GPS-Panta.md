@@ -16,3 +16,5 @@ Ninjamock näkymä:
 ![](http://student.labranet.jamk.fi/~K2438/petcapsule/Panta.PNG)
 
 * [Use Case](https://github.com/Zentti/Harjoitus/wiki/Ominaisuus-2:-USE-CASE-%28GPS-Panta%29)
+
+* [Takaisin](https://github.com/Zentti/Harjoitus/wiki/Vaatimusm%C3%A4%C3%A4rittely)

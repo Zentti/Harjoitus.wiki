@@ -31,4 +31,4 @@ Lopputuloksena asiakas näkee eläimensä nimen, onko eläin häkissä, sykkeen 
 
 Käyttötiheys riippuu täysin asiakkaan tarpeista nähdä tietoja lemmikistään.
 
-[Takaisin](https://github.com/Zentti/Harjoitus/wiki/Ominaisuus-2:-GPS-Panta)
+[Takaisin vaatiumusmäärittelyyn](https://github.com/Zentti/Harjoitus/wiki/Vaatimusm%C3%A4%C3%A4rittely)

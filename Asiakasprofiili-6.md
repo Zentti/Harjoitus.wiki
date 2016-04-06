@@ -10,4 +10,4 @@ Mahdollinen Pet Capsule-käyttäjä
 
 HoundDog-tutkapanta ja puhelin aplikaatio (Android)
 
-[Takaisin](https://github.com/Zentti/Harjoitus/wiki/Vaatimusm%C3%A4%C3%A4rittely)
+[Takaisin vaatiumusmäärittelyyn](https://github.com/Zentti/Harjoitus/wiki/Vaatimusm%C3%A4%C3%A4rittely)

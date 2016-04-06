@@ -1,3 +1,4 @@
+[Use case rekisteröityminen](https://github.com/Zentti/Harjoitus/wiki/USE-CASE-1-%28K%C3%A4ytt%C3%A4j%C3%A4tilin-luominen-ja-aktivointi%29)
 [Takaisin vaatimusmäärittelyyn tästä](https://github.com/Zentti/Harjoitus/wiki/Vaatimusmaarittely)
 ### Testitapaus ID  : TCID1234
 

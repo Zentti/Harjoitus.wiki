@@ -140,19 +140,16 @@ Videoleikkeiden ja kuvien tallentuminen oikeaan paikkaan, tallennuspaikan toimin
 
 ### Käyttötapaus 1
 
-   * [Rekisteröityminen](https://github.com/Jomppeli/training/wiki/K%C3%A4ytt%C3%B6tapaus-1-%28rekister%C3%B6ityminen%29)
+   * [Laitteen ostotapahtuma](https://github.com/Zentti/Harjoitus/wiki/USE-CASE-3-%28Laitteen-ostotapahtuma%29)
+
 
 ### Käyttötapaus 2
 
-   * [Käyttäjätilin luominen ja aktivointi](https://github.com/Zentti/Harjoitus/wiki/USE-CASE-%28K%C3%A4ytt%C3%A4j%C3%A4tilin-luominen-ja-aktivointi%29)
+   * [Häkin käyttöönotto](https://github.com/Zentti/Harjoitus/wiki/USE-CASE-2-%28H%C3%A4kin-k%C3%A4ytt%C3%B6%C3%B6notto%29)
 
 ### Käyttötapaus 3
 
-   * [Häkin käyttöönotto](https://github.com/Zentti/Harjoitus/wiki/USE-CASE-H%C3%A4kin-k%C3%A4ytt%C3%B6%C3%B6notto)
-
-### Käyttötapaus 4
-
-   * [Laitteen ostotapahtuma](https://github.com/Zentti/Harjoitus/wiki/USE-CASE-Laitteen-ostotapahtuma)
+   * [Käyttäjätilin luominen ja aktivointi](https://github.com/Zentti/Harjoitus/wiki/USE-CASE-1-%28K%C3%A4ytt%C3%A4j%C3%A4tilin-luominen-ja-aktivointi%29)
 
 ## Riskit  (Risks)
 

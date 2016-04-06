@@ -33,11 +33,15 @@ Internetyhteys, joka pystyy toistamaan videota, kamera, laite jolla videota kats
 
 ### Testauksessa huomioitavaa:
 
+[Testitapaus](https://github.com/Zentti/Harjoitus/wiki/Testitapaus-2:-Videopuhelu)
+
 Tietoturva, kirjautuminen toimii, video näkyy päätelaitteella. Videon toisto oikealla kuvalaadulla.
 
 ### Status
 
 Valmis
+
+[Testitapaus](https://github.com/Zentti/Harjoitus/wiki/Testitapaus-2:-Videopuhelu)
 
 
 * [Takaisin vaatimusmäärittelyyn](https://github.com/Zentti/Harjoitus/wiki/Vaatimusm%C3%A4%C3%A4rittely)

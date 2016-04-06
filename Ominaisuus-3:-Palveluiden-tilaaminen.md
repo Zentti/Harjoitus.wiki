@@ -14,3 +14,4 @@ Varausjärjestelmän toimivuus, työntekijöiden ammattitaito, sovelluksen toimi
 * Näkymä:
 
 ![](http://student.labranet.jamk.fi/~K2438/petcapsule/Palvelut.PNG)
+![](http://student.labranet.jamk.fi/~K2438/petcapsule/Palvelu.PNG)

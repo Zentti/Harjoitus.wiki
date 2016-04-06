@@ -2,7 +2,6 @@
 ### Testitapaus ID  : TCID1234
 
   * Testitapauksen suunnittelija: Zentti
-  * Testitapauksen hyväksyjä: Tarhytti
   * Luontipvm : 23.03.2016
 
 ### Päivityshistoria

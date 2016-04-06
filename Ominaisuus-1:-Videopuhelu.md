@@ -16,9 +16,9 @@ Ominaisuuden käyttötapaus
 
 
 ### Alustavat käyttäjätarinat 
-Jarno Purnu haluaa ottaa lomakohteestaan videopuhelun kissoillensa. Jarnon puhelimen nettiliittymä ei toimi lomakohteessa, mutta hän huomaa että hotellissa on ilmainen wifi. Jarmo käynnistää PetCapsule-sovelluksen, kirjautuu sisään ja valitsee **Video** päänäkymästä. Laite ja PetCapsule-häkki yhdistää ja videopuhelu on käynnissä. Jarno näkee videopuhelusta rakkaat kissansa ja huomaa että ne voivat hyvin. Jarnolle tuli hyvä mieli ja voi olla nyt hetken taas rauhassa. Hän lopettaa videopuhelun **Back** näppäimestä ja sammuttaa sovelluksen.
+[Asiakasprofiili 1](https://github.com/Zentti/Harjoitus/wiki/Asiakasprofiili-1) haluaa ottaa lomakohteestaan videopuhelun kissoillensa. Jarnon puhelimen nettiliittymä ei toimi lomakohteessa, mutta hän huomaa että hotellissa on ilmainen wifi. Jarmo käynnistää PetCapsule-sovelluksen, kirjautuu sisään ja valitsee **Video** päänäkymästä. Laite ja PetCapsule-häkki yhdistää ja videopuhelu on käynnissä. Jarno näkee videopuhelusta rakkaat kissansa ja huomaa että ne voivat hyvin. Jarnolle tuli hyvä mieli ja voi olla nyt hetken taas rauhassa. Hän lopettaa videopuhelun **Back** näppäimestä ja sammuttaa sovelluksen.
 
-[Jarno](https://github.com/Zentti/Harjoitus/wiki/Asiakasprofiili-1)
+
 
 
 ### Käyttöliittymänäkymä/mock

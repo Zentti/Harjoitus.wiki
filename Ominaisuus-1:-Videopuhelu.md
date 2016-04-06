@@ -40,4 +40,4 @@ Tietoturva, kirjautuminen toimii, video näkyy päätelaitteella. Videon toisto 
 Valmis
 
 
-* [Takaisin](https://github.com/Zentti/Harjoitus/wiki/Vaatimusm%C3%A4%C3%A4rittely)
+* [Takaisin vaatimusmäärittelyyn](https://github.com/Zentti/Harjoitus/wiki/Vaatimusm%C3%A4%C3%A4rittely)

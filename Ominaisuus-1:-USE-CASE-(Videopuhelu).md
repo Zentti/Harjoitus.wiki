@@ -1,3 +1,5 @@
+![](https://www.lucidchart.com/publicSegments/view/f5aec081-30f9-4979-a90e-8dd392b3e5b8/image.jpeg)
+
 ## Pet Capsule videopuhelu
 
 Asiakas käyttää sovelluksen videopuhelu ominaisuutta.

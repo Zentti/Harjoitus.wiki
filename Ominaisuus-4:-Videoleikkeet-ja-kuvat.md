@@ -14,3 +14,5 @@ Videoleikkeiden ja kuvien tallentuminen oikeaan paikkaan, tallennuspaikan toimin
 * Kuvanäkymä:
 
 ![](http://student.labranet.jamk.fi/~K2438/petcapsule/kuva.PNG)
+
+* [Use Case](https://github.com/Zentti/Harjoitus/wiki/Ominaisuus-4:-USE-CASE-%28Videoleikkeet-ja-kuvat%29)

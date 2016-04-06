@@ -1,3 +1,4 @@
+[Takaisin vaatimusmäärittelyyn tästä](https://github.com/Zentti/Harjoitus/wiki/Vaatimusmaarittely)
 ### Testitapaus ID  : TCID1234
 
   * Testitapauksen suunnittelija: Zentti
@@ -40,3 +41,5 @@ Sähköposti tuli alle minuutissa.
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
 Testi läpäisty
+
+[Takaisin vaatimusmäärittelyyn tästä](https://github.com/Zentti/Harjoitus/wiki/Vaatimusmaarittely)

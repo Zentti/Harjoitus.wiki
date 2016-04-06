@@ -9,3 +9,5 @@ Mahdollinen Pet Capsule-käyttäjä
 ## Välineet ja vehkeet:
 
 HoundDog-tutkapanta ja puhelin aplikaatio (Android)
+
+[Takaisin](https://github.com/Zentti/Harjoitus/wiki/Vaatimusm%C3%A4%C3%A4rittely)

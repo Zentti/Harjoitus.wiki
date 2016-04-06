@@ -10,3 +10,7 @@ Joku palvelin tai muu paikka jonne kuvat ja videoleikkeet voi tallentaa. Sovellu
 * Testauksessa huomioitavaa:
 
 Videoleikkeiden ja kuvien tallentuminen oikeaan paikkaan, tallennuspaikan toiminta. Videopuheluun yhdistetyn kuvaamisen toimivuus.
+
+* Kuvanäkymä:
+
+![](http://student.labranet.jamk.fi/~K2438/petcapsule/kuva.PNG)

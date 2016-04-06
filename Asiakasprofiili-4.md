@@ -12,4 +12,5 @@ Mahdollinen PetCapsule-asiakas
 ## Välineet ja vehkeet:
 
 Vehkeet kunnossa!
+
 [Takaisin vaatiumusmäärittelyyn](https://github.com/Zentti/Harjoitus/wiki/Vaatimusm%C3%A4%C3%A4rittely)

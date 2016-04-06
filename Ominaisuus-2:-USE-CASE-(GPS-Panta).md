@@ -1,0 +1,1 @@
+[Takaisin](https://github.com/Zentti/Harjoitus/wiki/Ominaisuus-2:-GPS-Panta)

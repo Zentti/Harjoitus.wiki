@@ -16,7 +16,7 @@ Ominaisuuden käyttötapaus
 
 ### Alustavat käyttäjätarinat 
 
-
+Matias Moilanen haluaa tietää, että hänen varaaninsa ja hämäkki voi hyvin ja ettei varaani ole syönyt hämähäkkiä. Matias avaa PetCapsule sovelluksen ja valitsee **GPS**. Hän näkee eläintensä tiedot. GPS ilmoittaa, että hämäkki on häkissänsä. Varaanin syke ja lämpötilat ovat kunnossa. Matias on tyytyväinen ja lopettaa tietojen seuraamisen. Matias painaa **Back** ja sammuttaa sovelluksen.
 
 ### Käyttöliittymänäkymä/mock
 

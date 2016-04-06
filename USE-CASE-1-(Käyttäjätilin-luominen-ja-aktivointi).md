@@ -37,4 +37,4 @@ Lopputuloksena asiakas on saanut tallennettua tiedot järjestelmään ja on tehn
 
 Järjestelmään tulee uusia aktivointeja ja käyttäjätilin luonteja aina kun uusi asiakas hankkii Pet capsule kopan, arvio tahdista noin 5000krt/vk
 
-* [Takaisin](https://github.com/Zentti/Harjoitus/wiki/Vaatimusm%C3%A4%C3%A4rittely)
+* [Takaisin vaatimusmäärittelyyn](https://github.com/Zentti/Harjoitus/wiki/Vaatimusm%C3%A4%C3%A4rittely)

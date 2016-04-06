@@ -155,6 +155,8 @@ Videoleikkeiden ja kuvien tallentuminen oikeaan paikkaan, tallennuspaikan toimin
 
 ### Testitapaus 1: [Salasanan palautus](https://github.com/Zentti/Harjoitus/wiki/Testitapaus-1)
 
+### Testitapaus 3: [Rekisteröityminen](https://github.com/Zentti/Harjoitus/wiki/Testitapaus-3:-Rekister%C3%B6ityminen)
+
 ## Riskit  (Risks)
 
    * Tunnistetaan ohjelmistoon/palveluun liittyviä riskejä..

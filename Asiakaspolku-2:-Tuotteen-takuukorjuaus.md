@@ -6,3 +6,6 @@
 * Olga toimittaa tuotteen lähimpään Pet Capsule liikkeeseen.
 * Tuote korjataan ja Olgalle ilmoitetaan että tuote on kunnossa.
 * Tuote toimitetaan takaisin Olgalle. 
+
+
+[Takaisin vaatiumusmäärittelyyn](https://github.com/Zentti/Harjoitus/wiki/Vaatimusm%C3%A4%C3%A4rittely)

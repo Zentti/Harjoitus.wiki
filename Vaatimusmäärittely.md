@@ -156,7 +156,7 @@ Videoleikkeiden ja kuvien tallentuminen oikeaan paikkaan, tallennuspaikan toimin
 
 ## Testitapaukset
 
-### Testitapaus 1: [Salasanan palautus](https://github.com/Zentti/Harjoitus/wiki/Testitapaus-1)
+### Testitapaus 1: [Salasanan palautus](https://github.com/Zentti/Harjoitus/wiki/Testitapaus-1-:-Salasanan-palautus)
 
 ### Testitapaus 2: [Videopuhelu](https://github.com/Zentti/Harjoitus/wiki/Testitapaus-2:-Videopuhelu)
 

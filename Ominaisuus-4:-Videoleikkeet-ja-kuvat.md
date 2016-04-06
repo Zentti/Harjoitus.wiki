@@ -17,6 +17,7 @@ Ominaisuuden käyttötapaus
 
 ### Alustavat käyttäjätarinat 
 
+[Asiakasprofiili 5](https://github.com/Zentti/Harjoitus/wiki/Asiakasprofiili-5) haluaa, että hän pystyy työmatkallaan ottamaan kuvia lemmikistään ja lähettämään niitä vanhemmilleen, jotta hekin tietävät, että lemmikki on varmasti kunnossa. Hän haluaa, että kuvan ottaminen on helppoa ja nopeaa, eikä vie paljoa aikaa työtehtävistä.
 
 ### Käyttöliittymänäkymä/mock
 

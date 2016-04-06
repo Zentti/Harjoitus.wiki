@@ -244,7 +244,7 @@ Videoleikkeiden ja kuvien tallentuminen oikeaan paikkaan, tallennuspaikan toimin
 
 ### Käyttötapaus 1
 
-   * [Rekisteröityminen](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
+   * [Rekisteröityminen](https://github.com/Jomppeli/training/wiki/K%C3%A4ytt%C3%B6tapaus-1-%28rekister%C3%B6ityminen%29)
 
 ### Käyttötapaus 2
 

@@ -248,15 +248,15 @@ Videoleikkeiden ja kuvien tallentuminen oikeaan paikkaan, tallennuspaikan toimin
 
 ### Käyttötapaus 2
 
-   * [Salasanan vaihto](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
+   * [Käyttäjätilin luominen ja aktivointi](https://github.com/Zentti/Harjoitus/wiki/USE-CASE-%28K%C3%A4ytt%C3%A4j%C3%A4tilin-luominen-ja-aktivointi%29)
 
 ### Käyttötapaus 3
 
-   * [Esimerkki4](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
+   * [Häkin käyttöönotto](https://github.com/Zentti/Harjoitus/wiki/USE-CASE-H%C3%A4kin-k%C3%A4ytt%C3%B6%C3%B6notto)
 
 ### Käyttötapaus 4
 
-   * [Esimerkki4](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
+   * [Laitteen ostotapahtuma](https://github.com/Zentti/Harjoitus/wiki/USE-CASE-Laitteen-ostotapahtuma)
 
 ## Riskit  (Risks)
 

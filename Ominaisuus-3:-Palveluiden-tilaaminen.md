@@ -16,7 +16,7 @@ Ominaisuuden käyttötapaus
 
 ### Alustavat käyttäjätarinat 
 
-
+Simo Selin on lomalla Afganistanissa löytämässä itseään. Jatkuvien taisteluiden keskellä Simo haluaa hemmotella eläimiensä ostamalla heille trimmauksia ja muita hemmottelu lisäpalveluita. Simo kaivaa reisitaskuhousuistansa satelliitti puhelimen, menee PetCapsulen verkkosivuille ja kirjautuu sisään. Simo valitsee **Services** ja tilaa haluamansa lisäpalvelut eläimillensä. Lisäpalvelu tilausten jälkeen Simo lopettaa yhteyden, koska hän ei halua talibaanien löytävän sijaintiaan.
 
 ### Käyttöliittymänäkymä/mock
 

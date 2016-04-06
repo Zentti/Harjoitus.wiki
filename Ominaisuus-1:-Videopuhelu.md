@@ -14,3 +14,5 @@ Tietoturva, kirjautuminen toimii, video näkyy päätelaitteella. Videon toisto 
 * Näkymä sovelluksessa:
 
 ![](http://student.labranet.jamk.fi/~K2438/petcapsule/video1.PNG)![](http://student.labranet.jamk.fi/~K2438/petcapsule/video2.PNG)
+
+* [Use Case](https://github.com/Zentti/Harjoitus/wiki/Ominaisuus-1:-USE-CASE-%28Videopuhelu%29)

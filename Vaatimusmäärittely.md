@@ -151,6 +151,10 @@ Videoleikkeiden ja kuvien tallentuminen oikeaan paikkaan, tallennuspaikan toimin
 
    * [Käyttäjätilin luominen ja aktivointi](https://github.com/Zentti/Harjoitus/wiki/USE-CASE-1-%28K%C3%A4ytt%C3%A4j%C3%A4tilin-luominen-ja-aktivointi%29)
 
+## Testitapaukset
+
+### Testitapaus 1: [Salasanan palautus](https://github.com/Zentti/Harjoitus/wiki/Testitapaus-1)
+
 ## Riskit  (Risks)
 
    * Tunnistetaan ohjelmistoon/palveluun liittyviä riskejä..

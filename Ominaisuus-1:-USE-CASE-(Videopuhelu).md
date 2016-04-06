@@ -33,6 +33,7 @@ Lopputuloksena asikas näkee reaalikuvaa oman koppansa kamerasta.
 Käyttötiheys riippuu täysin asiakkaan tarpeista nähdä videokuvaa kopastaan.
 
 
+[Takaisin testitapaukseen](https://github.com/Zentti/Harjoitus/wiki/Testitapaus-2:-Videopuhelu)
 [Takaisin](https://github.com/Zentti/Harjoitus/wiki/Ominaisuus-1:-Videopuhelu)
 
 

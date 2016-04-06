@@ -1,3 +1,5 @@
+![](http://student.labranet.jamk.fi/~K2438/petcapsule/video1.PNG)
+
 * Kuvaus:
 
 Käyttäjä pystyy ottamaan videoyhteyden omaan Pet Capsule koppaansa ja katselemaan lemmikkiään.

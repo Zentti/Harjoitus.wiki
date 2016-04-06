@@ -14,3 +14,5 @@ Tietoturva, sensoreiden toiminta ja oikeanlainen herkkyys, sovelluksen toiminta.
 Ninjamock näkymä:
 
 ![](http://student.labranet.jamk.fi/~K2438/petcapsule/Panta.PNG)
+
+* [Use Case](https://github.com/Zentti/Harjoitus/wiki/Ominaisuus-2:-USE-CASE-%28GPS-Panta%29)

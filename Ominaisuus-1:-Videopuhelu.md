@@ -39,10 +39,12 @@ Internetyhteys, joka pystyy toistamaan videota, kamera, laite jolla videota kats
 |VT0002| Palvelun täytyy toimia Windows Phonessa | 
 |VT0003| Palvelun täytyy toimia IOS:ssä |
 |VT0004| Palvelun täytyy toimia Windows Vistassa ja siitä uudemmissa |
-|VT0005| Palvelun täytyy toimia puhelimessa vaikka siinä ei olisi omaa kameraa |
-|VT0006| Käyttäjän täytyy pystyä pysäyttämään ja jatkamaan videota |
-|VT0007| Palvelun täytyy toimia sekä wifi, että mobiiliyhteydellä |
-|VT0008| Palvelun täytyy ilmoittaa virhe-viesti, mikäli yhteyteen tulee ongelmia |
+|VT0005| Palvelun täytyy toimia vähintään Ubuntu ja Debian Linux versioissa |
+|VT0006| Palvelun täytyy toimia toimia OS X:ssä |
+|VT0007| Palvelun täytyy toimia puhelimessa vaikka siinä ei olisi omaa kameraa |
+|VT0008| Käyttäjän täytyy pystyä pysäyttämään ja jatkamaan videota |
+|VT0009| Palvelun täytyy toimia sekä wifi, että mobiiliyhteydellä |
+|VT0010| Palvelun täytyy ilmoittaa virhe-viesti, mikäli yhteyteen tulee ongelmia |
 
 
 ### Testauksessa huomioitavaa:

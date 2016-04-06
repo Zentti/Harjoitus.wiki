@@ -7,17 +7,14 @@
 Asiakas luo itselleen käyttäjätilin ja aktivoi sen yhdessä Pet Capsule kopan kanssa. 
 
 
-###Laatija	Kirjataan laatijan nimi.
+###Laatija	
 
-  * Päiväys / Versio	Kirjataan laatimispäivä ja versio.
-  * Prosessi	Kuvataan mihin prosessiin käyttötapaus kuuluu.
-  * Esim. Asiakastietojen käsittelyprosessi.
+Niko Poutanen
 	
-### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
+### Käyttäjäroolit	
 
-  * rooli 1	esim. käsittelijä	Luku- ja kirjoitusoikeudet
-  * rooli 2	esim. toinen järjestelmä	Luku- ja kirjoitusoikeudet
-  * rooli 3	esim. pääkäyttäjä	Kaikki oikeudet
+* Rooli 1
+Asiakas/käyttäjä
 
 ### Esitiedot/ehdot	
 

@@ -16,7 +16,7 @@ Ominaisuuden käyttötapaus
 
 
 ### Alustavat käyttäjätarinat 
-
+Jarno Purnu haluaa ottaa lomakohteestaan videopuhelun kissoillensa. Jarnon puhelimen nettiliittymä ei toimi lomakohteessa, mutta hän huomaa että hotellissa on ilmainen wifi. Jarmo käynnistää PetCapsule-sovelluksen, kirjautuu sisään ja valitsee **Video** päänäkymästä. Laite ja PetCapsule-häkki yhdistää ja videopuhelu on käynnissä. Jarno näkee videopuhelusta rakkaat kissansa ja huomaa että ne voivat hyvin.
 
 
 ### Käyttöliittymänäkymä/mock

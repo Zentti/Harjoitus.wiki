@@ -1,0 +1,1 @@
+[Asiakasprofiili 7](https://github.com/Zentti/Harjoitus/wiki/Asiakasprofiili-7)

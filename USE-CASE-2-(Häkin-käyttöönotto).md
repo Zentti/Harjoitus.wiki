@@ -30,14 +30,14 @@ Laatikon poistaminen Pet Capsulen ympäriltä. Pet Capsule yhdistetään verkkov
 * **Palveluhistoria**
 
 
-## Pet Capsule Käyttäjätilin luominen ja aktivointi
+## Pet Capsule Häkin käyttöönotto kotona
 
-Asiakas luo itselleen käyttäjätilin ja aktivoi sen yhdessä Pet Capsule kopan kanssa. 
+Asiakas avaa tuotteen paketista kotona ja tekee tarvittavat toimenpiteet jotta häkki on käyttövalmis.  
 
 
 ###Laatija	
 
-Mikael Romanov
+Joonas Mankinen
 	
 ### Käyttäjäroolit	
 
@@ -46,23 +46,23 @@ Asiakas/käyttäjä
 
 ### Esitiedot/ehdot	
 
-Järjestelmällä ei ole oletuksena käyttäjästä mitään tietoja, käyttäjä syöttää itse nimen ja sähköpoistin ja salasanan.
+Käyttäjällä on Pet Capsulen ostopaketti, jonka sisällä on kaikki tarvittava.
 
 ### Käyttötapauksen kuvaus
 
-1. Käyttäjä syöttää tiedot järjestelmään (nimi, sähköposti, salasana)
-2. Tiedot tallentuvat järjestelmään. 
-3. Järjestelmä lähettää käyttäjän antamaan sähköpostiin vahvistusviestin.
-4. Käyttäjä aktivoi tilin viestillä.
-5. Aktivointi kirjautuu järjestelmään ja tili on valmis käytettäväksi. 
+1. Käyttäjä avaa paketin
+2. Yhdistää kopan verkkovirtaan ja myös verkkoon kaapeleiden avulla.
+3. Asiakas lataa sovelluksen puhelimeen/tietokoneelle.
+4. Asiakas luo käyttäjätunnuksen sovellukseen ().
+5. Käyttäjätunnus ja koppa yhdistetään toisiinsa kopan mukana tulleen avaintunnuksen avulla.
 
 	
 ### Lopputulos	
 
-Lopputuloksena käyttäjä on saanut tallennettua tiedot järjestelmään ja on tehnyt käyttäjätilin ja tili on valmis käytettäväksi. 
+Lopputuloksena asiakas on saanut kopan käyttövalmiiksi ja on yhdistänyt oman käyttäjätunnuksensa koppaan.
 
 ### Käyttötiheys	
 
-Järjestelmään tulee uusia aktivointeja ja käyttäjätilin luonteja aina kun uusi asiakas hankkii Pet capsule kopan, arvio tahdista noin 5000krt/vk
+Aina kun uusi asiakas on ostanut tuotteen hän suorittaa käyttöönoton, arvioita noin 5000krt/vk.
 
 

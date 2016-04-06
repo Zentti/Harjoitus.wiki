@@ -64,41 +64,6 @@ Sidosryhmät
 
 ![](https://www.lucidchart.com/publicSegments/view/8df5b207-ebcb-43eb-938a-bf82729794f4/image.png)
 
-Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edustajia
-
-  *  [Mikä ihmeen palvelupolku](https://www.google.fi/search?q=palvelupolku&espv=2&biw=1626&bih=843&site=webhp&tbm=isch&tbo=u&source=univ&sa=X&ved=0ahUKEwjU3Kn22pnKAhWDWywKHWrDB-wQsAQIHA)
-
-
-## Palvelun osa-aluejako (Service Domain areas)
-
-Millaisiin osa-alueiseiin voidaan ohjelmisto/palvelu voidaan jakaa.
-
-  * Tietokoneelle (Sovellus)
-  * Tietokoneelle (Työpöytä versio)
-  * Puhelimelle (Sovellus)
-  * Puhelimelle (Mobiili versio)
-
-Ohjelmiston osa-alueita/lohkoja:
-
-  * Hallintapaneeli:
-    * Käyttätilin poistaminen
-    * Salasanan vaihtaminen
-    * Sähköpostin vaihtaminen
-  * Tietokanta-palvelut:
-    * 
-    * 
-    * 
-  * Käyttöliittymät:
-    * IOS
-    * Android
-    * PC
-  * Autentikointi:
-    * Käyttäjätili
-    * Salasana
-    * Varmistus siitä, että kyseessä on oikea ihminen
-  * Laskutus:
-    * Sähköinen (Ilmainen)
-    * Kirjallinen(2,50€)
 
 ## Tärkeimmät asiakaspolut (Customer Journey Maps) valituiden asiakasprofiilien näkökulmasta
 

@@ -93,7 +93,7 @@ Internetyhteys, kamera, laite jolla videota katsoo, sovellukseen kohta josta vid
 Tietoturva, kirjautuminen toimii, video näkyy päätelaitteella. 
 
 
-### Ominaisuus 2: GPS panta
+### Ominaisuus 2: [GPS panta](https://github.com/Zentti/Harjoitus/wiki/Ominaisuus-2:-GPS-Panta)
 
 * Kuvaus: 
 
@@ -108,7 +108,7 @@ Pet Capsule koppaan lisättävät sensorit ja eläimen kaulaan laitettava Pet Ca
 Tietoturva, sensoreiden toiminta ja oikeanlainen herkkyys, sovelluksen toiminta. 
 
 
-### Ominaisuus 3: Palveluiden tilaaminen
+### Ominaisuus 3: [Palveluiden tilaaminen](https://github.com/Zentti/Harjoitus/wiki/Ominaisuus-3:-Palveluiden-tilaaminen)
 
 * Kuvaus
 
@@ -122,7 +122,7 @@ Pet Capsule hotelli. Tietojärjestelmä johon Pet Capsule sovelluksen avulla voi
 
 Varausjärjestelmän toimivuus, työntekijöiden ammattitaito, sovelluksen toimivuus. 
 
-### Ominaisuus 4: Videoleikkeet ja kuvat
+### Ominaisuus 4: [Videoleikkeet ja kuvat](https://github.com/Zentti/Harjoitus/wiki/Ominaisuus-4:-Videoleikkeet-ja-kuvat)
 
 * Kuvaus:
 

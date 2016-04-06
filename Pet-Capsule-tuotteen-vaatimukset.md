@@ -23,3 +23,5 @@
 * 23. Sovellus ei vaadi pankkikorttia
 * 24. Käyttäjätili on suojattu
 * 25. Salasana/käyttäjätunnus/sähköposti voidaan palauttaa/vaihtaa
+
+[Tästä takaisin vaatimusmäärittelyyn](https://github.com/Zentti/Harjoitus/wiki/Vaatimusm%C3%A4%C3%A4rittely)

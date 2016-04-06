@@ -16,11 +16,6 @@ Tarkista että salasanan palautuksessa lähetettävä sähköposti tulee vähint
 
 Tavoitteena saada salasanan palautuksessa käyttäjälle lähetettävä sähköposti perille ennen kuin salasanan palautuksesta on kulunut 2min. 
 
-### Linkit
-
-  * Vaatimus: [REQID10202]() Asiakkaan kirjautumispyyntö palveluun saa kestää normaalisti korkeintaan (3) sekuntia   
-  * Käyttötapaus: [UC12345]()
-  * Ominaisuus: [XXXXX]()
 
 ### Alkutilanne (Pre-state): 
 

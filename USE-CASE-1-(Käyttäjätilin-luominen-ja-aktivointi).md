@@ -28,8 +28,6 @@ Järjestelmällä ei ole oletuksena käyttäjästä mitään tietoja, käyttäj�
 4. Käyttäjä aktivoi tilin viestillä.
 5. Aktivointi kirjautuu järjestelmään ja tili on valmis käytettäväksi. 
 
-### Poikkeukset
- 
 	
 ### Lopputulos	
 

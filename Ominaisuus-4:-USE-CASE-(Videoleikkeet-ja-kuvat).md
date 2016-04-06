@@ -1,14 +1,6 @@
+## Pet Capsule Videoleikkeet ja kuvat
 
-
-    Käyttäjä valitsee sovelluksesta Picture
-    Sovellus ottaa kuvan
-    Näyttää sen käyttäjälle
-    Sovellus tallentaa sen suoraan käyttäjän laitteeseen
-    Käyttäjä voi katsoa laitteestaan kuvia
-    Kuvan otettua painamalla Back käyttäjä pääsee takaisin sovelluksen päänäkymään
-
-
-Asiakas käyttää sovelluksessa olevaa gps pantajärjestelmää.
+Asiakas ottaa sovelluksen avulla videoleikkeitä tai kuvia kopassa olevalla kameralla. 
 
 ###Laatija	
 
@@ -25,18 +17,20 @@ Järesjelmä hyödyntää asiakkaan luomaa tiliä ja tietoja ja lemmikkiin asete
 
 ### Käyttötapauksen kuvaus
 
-1. Asiakas laittaa pannan eläimellensä
-2. Asiaks käynnistää sovelluksen
-3. Asiaks valitsee GPS paikannaksen
-4. Asiakas näkee eläimensä nimen, onko eläin häkissä, sykkeen ja ruumiin lämpötilan
+1. Käyttäjä valitsee sovelluksesta Picture
+2. Sovellus ottaa kuvan
+3. Näyttää sen käyttäjälle
+4. Sovellus tallentaa sen suoraan käyttäjän laitteeseen
+5. Käyttäjä voi katsoa laitteestaan kuvia
+6. Kuvan otettua painamalla Back käyttäjä pääsee takaisin sovelluksen päänäkymään
 
 	
 ### Lopputulos	
 
-Lopputuloksena asiakas näkee eläimensä nimen, onko eläin häkissä, sykkeen ja ruumiin lämpötilan.
+Lopputuloksena asiakas saa otettua ja tallennettua kuvia ja videoita kopan kameralla.  
 
 ### Käyttötiheys	
 
-Käyttötiheys riippuu täysin asiakkaan tarpeista nähdä tietoja lemmikistään.
+Käyttötiheys riippuu täysin asiakkaan tarpeista ottaa videoita tai kuvia kopasta. 
 
 [Takaisin](https://github.com/Zentti/Harjoitus/wiki/Ominaisuus-4:-Videoleikkeet-ja-kuvat)

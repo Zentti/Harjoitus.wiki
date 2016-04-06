@@ -10,3 +10,7 @@ Pet Capsule hotelli. Tietojärjestelmä johon Pet Capsule sovelluksen avulla voi
 * Testauksessa huomioitavaa:
 
 Varausjärjestelmän toimivuus, työntekijöiden ammattitaito, sovelluksen toimivuus. 
+
+* Näkymä:
+
+![](http://student.labranet.jamk.fi/~K2438/petcapsule/Palvelut.PNG)

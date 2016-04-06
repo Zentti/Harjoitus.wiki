@@ -17,3 +17,5 @@ Varausjärjestelmän toimivuus, työntekijöiden ammattitaito, sovelluksen toimi
 ![](http://student.labranet.jamk.fi/~K2438/petcapsule/Palvelu.PNG)
 
 * [Use Case](https://github.com/Zentti/Harjoitus/wiki/Ominaisuus-3:-USE-CASE-%28Palveluiden-tilaaminen%29)
+
+* [Takaisin](https://github.com/Zentti/Harjoitus/wiki/Vaatimusm%C3%A4%C3%A4rittely)

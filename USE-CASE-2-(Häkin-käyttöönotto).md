@@ -37,3 +37,4 @@ Lopputuloksena asiakas on saanut kopan käyttövalmiiksi ja on yhdistänyt oman 
 Aina kun uusi asiakas on ostanut tuotteen hän suorittaa käyttöönoton, arvioita noin 5000krt/vk.
 
 
+* [Takaisin](https://github.com/Zentti/Harjoitus/wiki/Vaatimusm%C3%A4%C3%A4rittely)

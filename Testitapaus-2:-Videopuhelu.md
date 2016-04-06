@@ -1,3 +1,5 @@
+[Tästä takaisin vaatimusmäärittelyyn](https://github.com/Zentti/Harjoitus/wiki/Vaatimusm%C3%A4%C3%A4rittely)
+
 ### Testitapaus ID : TCID1234
 
 * Testitapauksen suunnittelija: MasterOfBrainStorming
@@ -37,3 +39,5 @@ Videopuhelu käynnistyi alle 2min.
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
 Testi läpäisty
+
+[Tästä takaisin vaatimusmäärittelyyn](https://github.com/Zentti/Harjoitus/wiki/Vaatimusm%C3%A4%C3%A4rittely)

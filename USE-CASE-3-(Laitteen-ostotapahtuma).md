@@ -26,7 +26,7 @@ Asiakas menee nettisivulle josta se tilaa itselleen tuotteen.
 3. Asiakas suorittaa tilauksen
 4. Myyjä vahvistaa tilauksen ja päivittää varastotilanteen.
 5. Myyjä lähettää tuotteen asiakkaalle
-6. Asiakas saa tuotteen ja aloittaa käyttöönoton ().
+6. Asiakas saa tuotteen ja aloittaa käyttöönoton ([Käyttöönotto](https://github.com/Zentti/Harjoitus/wiki/USE-CASE-2-%28H%C3%A4kin-k%C3%A4ytt%C3%B6%C3%B6notto%29)).
 
 	
 ### Lopputulos	

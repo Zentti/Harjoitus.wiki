@@ -12,10 +12,6 @@ Julkinen
 * Niko Poutanen
 * Mikael Romanov
 
-## Sisältö
-
-Sisällysluettelo ?
-
 
 ## Johdatus
 

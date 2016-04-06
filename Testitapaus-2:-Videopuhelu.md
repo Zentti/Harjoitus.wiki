@@ -17,16 +17,16 @@ Alkutilanne (Pre-state):
 Käyttäjä on sovelluksen etusivulla ja haluaa videopuhelun
 Testiaskeleet (Test Steps)
 
-    Käyttäjä valitsee videopuhelun
-    Sovellus käynnistää videopuhelun ja yhdistää laitteeseen
-    Yhdistäminen ei saa ylittää 2min enempää
+* Käyttäjä valitsee videopuhelun
+* Sovellus käynnistää videopuhelun ja yhdistää laitteeseen
+* Yhdistäminen ei saa ylittää 2min enempää
 
 Huomioitava testin aikana
 
 esim
 
-    Huomioi: videopuhelu käynnistyy ja yhdistää.
-    Huomioi: että videopuhelun käynnistykseen ei mene kuin max 2min.
+* Huomioi: videopuhelu käynnistyy ja yhdistää.
+* Huomioi: että videopuhelun käynnistykseen ei mene kuin max 2min.
 
 Testin lopputilanne (End-State)
 

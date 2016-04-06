@@ -64,7 +64,11 @@ Sidosryhmät
 
 ## Tärkeimmät asiakaspolut (Customer Journey Maps) valituiden asiakasprofiilien näkökulmasta
 
-  * Tarkennetaan kuvausta tehtävän mukaisesti ?
+* [Asiakaspolku 1](https://github.com/Zentti/Harjoitus/wiki/Asiakaspolku-1:-K%C3%A4ytt%C3%B6%C3%B6notto)
+
+* [Asiakaspolku 2](https://github.com/Zentti/Harjoitus/wiki/Asiakaspolku-2:-Tuotteen-takuukorjuaus)
+
+* [Asiakaspolku 3](https://github.com/Zentti/Harjoitus/wiki/Asiakaspolku-3:-Tuotteen-uudelleenasennus)
 
 
 ## Tärkeimmät piirteet/ominaisuudet (Features)

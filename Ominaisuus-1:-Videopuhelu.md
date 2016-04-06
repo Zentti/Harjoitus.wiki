@@ -1,4 +1,4 @@
-![](http://student.labranet.jamk.fi/~K2438/petcapsule/video1.PNG)
+![](http://student.labranet.jamk.fi/~K2438/petcapsule/video1.PNG)![](http://student.labranet.jamk.fi/~K2438/petcapsule/video2.PNG)
 
 * Kuvaus:
 

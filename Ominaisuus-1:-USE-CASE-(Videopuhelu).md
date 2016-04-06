@@ -1,4 +1,4 @@
-## Pet Capsule [videopuhelu](https://github.com/Zentti/Harjoitus/wiki/Ominaisuus-1:-Videopuhelu)
+## Pet Capsule videopuhelu
 
 Asiakas käyttää sovelluksen videopuhelu ominaisuutta.
 
@@ -33,7 +33,7 @@ Lopputuloksena asikas näkee reaalikuvaa oman koppansa kamerasta.
 Käyttötiheys riippuu täysin asiakkaan tarpeista nähdä videokuvaa kopastaan.
 
 
-
+[Takaisin](https://github.com/Zentti/Harjoitus/wiki/Ominaisuus-1:-Videopuhelu)
 
 
 
